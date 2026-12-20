@@ -23,8 +23,8 @@
   },
   "homepage": "https://github.com/hebcal/hebcal-learning#readme",
   "dependencies": {
-    "@hebcal/core": "^6.16.0",
-    "@hebcal/hdate": "^0.23.1",
+    "@hebcal/core": "^6.17.2",
+    "@hebcal/hdate": "^0.23.3",
     "quick-lru": "^8.0.0"
   },
   "files": [
@@ -47,11 +47,11 @@
     "test:watch": "vitest"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "gettext-parser": "^10.0.0",
-    "oxlint": "^1.93.0",
-    "prettier": "^3.10.1",
-    "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "@types/node": "^26.6.12",
+    "gettext-parser": "^10.0.4",
+    "oxlint": "^1.98.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
