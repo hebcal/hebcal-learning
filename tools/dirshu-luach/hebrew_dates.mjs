@@ -7,18 +7,18 @@
 // The conversion lives here rather than in Python so that @hebcal/hdate -- the
 // same library the calendar itself uses -- stays the single authority.
 import fs from 'node:fs';
-import {HDate, greg} from '@hebcal/hdate';
+import {HDate, abs2greg, greg2abs} from '@hebcal/hdate';
 
 const [from, to, out] = process.argv.slice(2);
 const iso = s => {
   const [y, m, d] = s.split('-').map(Number);
-  return greg.greg2abs(new Date(y, m - 1, d));
+  return greg2abs(new Date(y, m - 1, d));
 };
 
 const map = {};
 for (let abs = iso(from); abs <= iso(to); abs++) {
   const hd = new HDate(abs);
-  map[greg.abs2greg(abs).toISOString().slice(0, 10)] = {
+  map[abs2greg(abs).toISOString().slice(0, 10)] = {
     d: hd.getDate(),
     m: hd.getMonthName(),
     y: hd.getFullYear(),
