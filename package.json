@@ -1,6 +1,6 @@
 {
   "name": "@hebcal/learning",
-  "version": "6.13.3",
+  "version": "6.14.0",
   "description": "Daily learning schedules: Daf Yomi, Mishna Yomi, etc",
   "module": "dist/esm/index.js",
   "type": "module",
@@ -23,8 +23,8 @@
   },
   "homepage": "https://github.com/hebcal/hebcal-learning#readme",
   "dependencies": {
-    "@hebcal/core": "^6.17.2",
-    "@hebcal/hdate": "^0.23.3",
+    "@hebcal/core": "^7.0.0",
+    "@hebcal/hdate": "^0.24.0",
     "quick-lru": "^8.0.0"
   },
   "files": [
@@ -49,7 +49,7 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "gettext-parser": "^10.0.4",
-    "oxlint": "^1.98.0",
+    "oxlint": "^1.100.0",
     "prettier": "^3.10.3",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2"
